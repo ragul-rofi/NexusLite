@@ -1,0 +1,20 @@
+# File: .github/CODEOWNERS
+
+# Backend Core - Kiro is primary, Copilot can assist
+/backend/internal/crdt/          @kiro-workspace @copilot-workspace
+/backend/internal/gossip/        @kiro-workspace
+
+# API Layer - Kiro owns
+/backend/cmd/                    @kiro-workspace
+/infrastructure/terraform/       @kiro-workspace
+
+# Frontend - Antigravity owns
+/frontend/                       @antigravity-workspace
+
+# Tests - All tools can contribute
+/backend/**/*_test.go           @copilot-workspace @kiro-workspace
+/frontend/**/*.test.ts          @antigravity-workspace
+
+# Documentation - Copilot drafts, you approve
+/docs/                          @copilot-workspace
+/README.md                      @copilot-workspace
